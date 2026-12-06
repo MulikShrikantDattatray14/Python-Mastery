@@ -29,3 +29,10 @@ Diagnostic → explanation → worked example → independent prediction/approac
 - Apply throughout the Data Engineering journey, including projects, system design and interviews. Target competitive INR 30 LPA+ roles without guaranteeing an offer.
 
 See 00-Roadmap/Coaching-Framework.md and the 40-day roadmap for progression and persistence policy.
+
+## Python teaching bridge — JavaScript to Python (learner preference, 2026-12-06)
+- Learner has been studying JavaScript since 2022. Use existing JavaScript knowledge as a bridge, without assuming mastery of every JS concept.
+- Teach Python concepts with equivalent JavaScript and Python examples side by side where meaningful. Explain shared logic, syntax, runtime semantics and differences explicitly; identify concepts without direct equivalents instead of forcing analogies.
+- Highlight migration pitfalls (dynamic typing, truthiness, equality, mutability, scoping, collections, iteration, exceptions, asynchronous behavior) as relevant to the current lesson.
+- Progress from familiar JavaScript examples to idiomatic Python, then practical Data Engineering examples. Use short diagnostics to skip unnecessary repetition; assess independent Python implementation and retention.
+- Keep independent assessments free of unrequested hints; use comparisons during teaching and feedback, not to reveal assessment answers.
