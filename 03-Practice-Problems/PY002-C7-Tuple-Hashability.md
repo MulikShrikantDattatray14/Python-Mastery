@@ -1,0 +1,3 @@
+# PY002-C7 — Tuple hashability
+
+2026-12-06. Independent 10/10 (5,2,2,1). All five hashability predictions correct, dictionary composite key lookup 5000, unhashable list key TypeError. Golden rule: a tuple is hashable only if all its elements are hashable. Actual container Python 3.13.5 execution in this turn verified all five hash calls and both dictionary operations. Earlier runtime claims lacking execution evidence remain unverified. Next PY002-C8 practical tuple assessment. Tuple milestones 7/8 (87.5%); Python daily 20%, overall 52.94%, based on completed planned targets not elapsed hours. SQL paused J014-C. Sunday standard 4h15, optional maximum 5h; regular days 8h30. Delayed review Dec 7.
