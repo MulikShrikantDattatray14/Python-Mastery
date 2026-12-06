@@ -1,0 +1,3 @@
+# PY001-A — Dynamic typing
+
+2026-12-06. Independent 8/10 (JS 1/2, Python 3/4, type declaration 2/2, dynamic typing 2/2). Learner predicted JS int/string/float/boolean instead of number/string/number/boolean; Python int/str/float/bolean instead of int/str/float/bool. Dynamic typing explanation correct: names can be rebound to values of different types. Actual container execution confirmed both outputs using Python 3.13.5 and Node v22.16.0. Recall type names Dec 7. Next PY001-B strong vs weak typing and coercion; foundation diagnostic ongoing, no whole block credited yet. Python daily 0%, overall 47.06%, SQL paused J014-C. Actual minutes unlogged.
