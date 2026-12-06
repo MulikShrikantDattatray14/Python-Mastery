@@ -1,3 +1,11 @@
+## V2 source audit baseline
+PNP 80-page PDF: all pages indexed; original full-text atomic reconciliation pending. BossCoder seven lectures, 148 pages and 71 assignment records inventoried from archived audits; original concept and assignment reconciliation pending. All 18 PNP coding patterns mandatory. Source is minimum scope, not exclusive curriculum.
+
+Track original locator, atomic concept/exercise, canonical ID, source-inspection evidence, taught, independent assessment, retention, gaps. Do not claim zero omissions until reconciled.
+
+
+## Historical record — superseded where conflicting
+
 # Source coverage
 
 | Material | Location | Verification |
