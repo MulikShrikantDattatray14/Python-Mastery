@@ -36,3 +36,6 @@ See 00-Roadmap/Coaching-Framework.md and the 40-day roadmap for progression and 
 - Highlight migration pitfalls (dynamic typing, truthiness, equality, mutability, scoping, collections, iteration, exceptions, asynchronous behavior) as relevant to the current lesson.
 - Progress from familiar JavaScript examples to idiomatic Python, then practical Data Engineering examples. Use short diagnostics to skip unnecessary repetition; assess independent Python implementation and retention.
 - Keep independent assessments free of unrequested hints; use comparisons during teaching and feedback, not to reveal assessment answers.
+
+## Python-first refinement — 2026-12-06
+JavaScript is solely a comparison bridge, not an independent learning or assessment target. Prioritize Python semantics, idioms, independent implementation and DE applications. Teach list, tuple, set and dict to mastery, including methods, mutability, hashability, ordering, complexity, pitfalls and practical exercises; emphasize tuple as unfamiliar to learner. Distinguish JS Map (Python dict) from Python map() (lazy transformation). Use JS snippets only where useful.
