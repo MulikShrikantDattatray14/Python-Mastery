@@ -1,0 +1,3 @@
+# PY002-C2 — Tuple recall
+
+2026-12-06. 9/10 (3/3 slicing,2/2 rebinding,1.5/2 mutation,2.5/3 explanation; rubric assigned during evaluation). All slices and alias rebinding correct. Unhandled TypeError prevents later prints; mutation means changing existing object's state, not only key-value pairs. Actual container Python 3.13.5 test confirmed slices (100,200,300), (300,400), (300,400,500), rebinding (40,50,60) and (10,20,30), and TypeError before prints (exception caught in test harness). Earlier runtime claims without tool evidence remain unverified. Next tuple packing/unpacking. Python daily 20%, overall 52.94%, SQL paused J014-C. Actual minutes unlogged. Review Dec 7.
