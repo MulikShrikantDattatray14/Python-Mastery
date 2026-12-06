@@ -1,0 +1,3 @@
+# PY002-C5 — Tuple methods
+
+2026-12-06. Independent 8/8. All eight answers correct: 3,1,3,5,0,ValueError,True,ValueError. Golden rules: count counts occurrences (zero if absent); index returns first match within start-inclusive stop-exclusive search window, raises ValueError if absent; in returns Boolean membership. Actual container Python 3.13.5 execution confirmed all eight results in this turn, plus nested-list append and rejected tuple slot replacement. Earlier runtime claims without execution evidence are not verified by this test. Next PY002-C6 nested mutable objects. Tuple teaching 5/8 (62.5%); Python daily 20%, overall 52.94%, SQL paused J014-C. Actual minutes unlogged. Delayed review proposed Dec 7.
