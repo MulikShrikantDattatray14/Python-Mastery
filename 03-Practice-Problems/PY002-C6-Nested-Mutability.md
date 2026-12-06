@@ -1,0 +1,3 @@
+# PY002-C6 — Nested mutable objects
+
+2026-12-06. Independent 9/10 (2,2,1,2,2). All predictions correct except Q3 exception class: TypeError not ValueError. Learner states tuple immutability is shallow, not deep. Actual container Python 3.13.5 executed all four snippets this turn; outputs (10,[20,30,40]), (10,[500,30]), TypeError: 'tuple' object does not support item assignment, and both (10,[20,30,100]) with identity True. Also tested hash((101,'Rahul')), hash((101,[20,30])) (TypeError unhashable list), hash((101,(20,30))) successfully or as noted. Earlier runtime claims without tool evidence remain unverified. Next PY002-C7 hashability. Tuple milestones 6/8 (75%), Python daily 20%, overall 52.94%; SQL paused J014-C. Actual minutes unlogged. Review Dec 7.
